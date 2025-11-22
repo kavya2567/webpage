@@ -47,7 +47,7 @@
     
 }
 .section2 #p2{
-    margin-left:400px;
+    margin-left:350px;
     font-size:20px; 
     color:rgb(114, 112, 110);
 }
@@ -63,12 +63,12 @@
 .div11{
     width: 450px;
     height: 350px;
-    margin-left: 270px;
+    margin-left: 250px;
     
 }
 
 .div12 {
-    margin-left:450px; 
+    margin-left:400px; 
     width: 450px;  
     font-size: 20px;
     color:rgb(114, 112, 110);
@@ -90,7 +90,7 @@
     border:2px solid;
     height:50px;
     width:1500px;
-    margin-left: 170px;
+    margin-left: 140px;
     background-color:rgb(114, 112, 110);
     text-align:center;
     color:white;
@@ -144,7 +144,7 @@
 }
 .section6{
     width:75%;
-    margin-left:400px;
+    margin-left:350px;
 }
 .section6 img{
     height:280px;
@@ -195,7 +195,7 @@ button{
     height:250px;
     width:450px;
     border-radius:10px;
-    margin-left:400px;
+    margin-left:350px;
 
 }
 .para1{
@@ -206,7 +206,7 @@ button{
 .input{
     width:300px;
     height:50px;
-    margin-left:900px;
+    margin-left:850px;
 
 }
 .input::placeholder{
@@ -215,7 +215,7 @@ button{
     font-size:20px;
 }
 #input3{
-    width:800px;
+    width:700px;
 }
 .section10{
     width:100%;
